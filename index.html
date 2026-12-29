@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>מאמנים את המוח בשיחה</title>
 <meta name="claude:search" content="אתר בעברית לגיל השלישי על הפעלת המוח בשיחה עם צ'טבוט. יש בו רקע קצר, 17 מיומנויות מנטליות, מקורות לכל מיומנות ו-30 תרגילים עם נוסחים להעתקה, ותוכנית שבועית. מדריך וחוברת תרגול, עם איור של כוס תה וטלפון על רקע צהוב.">
-<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&family=Suez+One&display=swap"><style>:root{color-scheme:light dark;--bg:light-dark(#fff,#220f27);--ink:light-dark(#2f1236,#f8ecf6);--soft:light-dark(#6a4a70,#cfb3d2);--pan:light-dark(#fff3cf,#371a3e);--line:light-dark(#e3d3e5,#573560);--sun:#ffc933;--plum:#3a1640;--red:light-dark(#c21a3f,#ff8ba0)}
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="alternate" hreflang="he" href="https://giladkeinan.github.io/Mental-Fitness-in-Later-Life/"><link rel="alternate" hreflang="en" href="https://giladkeinan.github.io/Mental-Fitness-in-Later-Life/en.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&family=Suez+One&display=swap"><style>:root{color-scheme:light dark;--bg:light-dark(#fff,#220f27);--ink:light-dark(#2f1236,#f8ecf6);--soft:light-dark(#6a4a70,#cfb3d2);--pan:light-dark(#fff3cf,#371a3e);--line:light-dark(#e3d3e5,#573560);--sun:#ffc933;--plum:#3a1640;--red:light-dark(#c21a3f,#ff8ba0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px}
@@ -10,8 +10,9 @@ h1{font-size:clamp(36px,5.2vw,58px)}h2{font-size:clamp(29px,3.4vw,40px)}h3{font-
 p{margin:0 0 .7em;max-width:66ch}a{color:var(--red);text-underline-offset:3px}ul,ol{margin:0;padding-inline-start:1.3em}li{margin-bottom:.35em}
 bdi,.ltr{unicode-bidi:isolate}
 .band{padding-block:clamp(32px,4.5vw,68px);padding-inline:max(5vw,16px)}.in{max-width:1180px;margin:auto}
-header{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff}
-nav{display:flex;gap:4px;overflow-x:auto;max-width:1180px;margin:auto;padding:0 max(8px,1vw)}
+header{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff;display:flex;justify-content:center;align-items:center}
+nav{display:flex;gap:4px;overflow-x:auto;flex:0 1 1060px;padding:0 max(8px,1vw)}
+.lang{flex:none;display:flex;margin-inline:8px;border:2px solid #fff;border-radius:10px;overflow:hidden;font-size:16px;font-weight:700}.lang>*{display:flex;align-items:center;min-height:40px;padding:4px 12px}.lang span{background:var(--sun);color:#2f1236}.lang a{color:#fff;text-decoration:none}.lang a:hover{background:#55295d}.lang :focus-visible{outline-color:var(--sun);outline-offset:-4px}
 nav a{flex:none;color:#fff;text-decoration:none;padding:14px 13px;min-height:44px;font-size:17px}nav a:first-child{font-family:"Suez One",serif}nav a:hover{background:#55295d}nav a[aria-current]{box-shadow:inset 0 -4px var(--sun)}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}nav :focus-visible{outline-color:var(--sun);outline-offset:-4px}
 .hero{background:var(--sun);color:#2f1236;padding-block:clamp(24px,3vw,44px) 0;overflow:hidden}
@@ -35,7 +36,7 @@ table{width:100%;border-collapse:collapse;margin-top:22px}td,th{text-align:start
 .top{background:var(--sun);color:#2f1236}.top p{font-size:21px;margin:14px 0 0}.top a{color:#2f1236}
 .crumb{font-size:17px;display:inline-block;margin-bottom:14px}
 .ss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 5vw;list-style:none;padding:0;margin-top:16px}
-.ss li{border-top:1px solid var(--line);padding:16px 0;margin:0}.ss p{margin:0 0 6px}.ss a{font-size:16px;line-height:1.4;display:block;overflow-wrap:anywhere}.ss a[dir=ltr]{text-align:right}
+.ss li{border-top:1px solid var(--line);padding:16px 0;margin:0}.ss p{margin:0 0 6px}.ss a{font-size:16px;line-height:1.4;display:block;overflow-wrap:anywhere}[dir=rtl] .ss a[dir=ltr]{text-align:right}
 .ss .wt{font-size:20px;font-weight:700;padding:4px 0}.ss.w p{margin:0}.wh{margin-top:44px}.wh:first-child{margin-top:0}
 .e{background:var(--pan);border-radius:16px;padding:clamp(18px,2.4vw,30px);margin-top:20px}.e .m{color:var(--soft);font-size:17px;margin:6px 0 14px}
 .e .say{box-shadow:0 0 0 1px var(--line);max-width:75ch;white-space:pre-line}.e .btns{margin:0 0 16px}.e .d{margin-top:6px}
@@ -46,10 +47,10 @@ footer{background:var(--plum);color:#fff;font-size:17px}footer p{max-width:80ch}
 .js [data-v]:not(.on){display:none}
 #toast{position:fixed;bottom:20px;inset-inline:16px;margin:auto;width:max-content;max-width:calc(100% - 32px);background:#2f1236;color:#fff;border:2px solid var(--sun);border-radius:12px;padding:12px 20px;z-index:9}#toast:empty{display:none}
 @media(max-width:860px){.hero .in,.bg,.bg2,.two,.sk,.ss{grid-template-columns:minmax(0,1fr)}.hero .t{padding-bottom:0}.hero svg{max-width:560px;margin:auto}}
-@media(max-width:600px){thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}td{border:0;padding:3px 0}td:first-child{font-weight:700;font-size:20px}.btns>*{flex:1 1 auto;justify-content:center}}
+@media(max-width:600px){.lang span{display:none}.lang>*{min-height:44px}thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}td{border:0;padding:3px 0}td:first-child{font-weight:700;font-size:20px}.btns>*{flex:1 1 auto;justify-content:center}}
 @media print{header,.btns,footer,#toast{display:none}}
 </style><script>document.documentElement.classList.add('js')</script></head><body>
-<header><nav aria-label="ניווט ראשי"><a href="#home">מאמנים את המוח</a><a href="#background">רקע</a><a href="#start">איך מתחילים</a><a href="#skills">מיומנויות</a><a href="#week">תוכנית שבועית</a><a href="#watch">לצפייה</a><a href="#sources">מקורות</a><a href="#about">אודות</a></nav></header>
+<header><nav aria-label="ניווט ראשי"><a href="#home">מאמנים את המוח</a><a href="#background">רקע</a><a href="#start">איך מתחילים</a><a href="#skills">מיומנויות</a><a href="#week">תוכנית שבועית</a><a href="#watch">לצפייה</a><a href="#sources">מקורות</a><a href="#about">אודות</a></nav><div class="lang" role="group" aria-label="שפת האתר"><span lang="he" aria-current="true">עברית</span><a id="lsw" href="en.html" lang="en" hreflang="en">English</a></div></header>
 <main data-v class="on" id="home" data-t=""><section class="band hero"><div class="in"><div class="t"><h1>מאמנים את המוח בשיחה</h1><p>17 מיומנויות מנטליות, המחקר שמאחוריהן ו-30 תרגילים לשיחה עם צ'טבוט. בגיל השלישי, בקצב שלכם, בלי ידע טכני.</p><div class="btns"><a class="b f" href="#start">איך מתחילים</a><a class="b" href="#skills">בחירת מיומנות</a></div></div><svg viewBox="0 0 620 500" role="img" aria-label="שולחן מטבח ועליו כוס תה עם נענע וטלפון שממנו יוצאת שאלה">
 <defs><linearGradient id="tea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e98a1c"/><stop offset="1" stop-color="#b8430f"/></linearGradient><linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b3b86"/><stop offset="1" stop-color="#4c1f55"/></linearGradient><clipPath id="gl"><path d="M92 222h136l-13 206q-2 14-16 14h-78q-14 0-16-14z"/></clipPath></defs>
 <circle cx="330" cy="240" r="215" fill="#ffdc78"/>
@@ -160,6 +161,7 @@ if(b.dataset.q)copy(('o'in b.dataset?O+'\n\n':'')+b.dataset.q);
 if(b.dataset.done){const n=+b.dataset.done;done=done.includes(n)?done.filter(x=>x!==n):[...done,n];try{localStorage.setItem(KEY,JSON.stringify(done))}catch{}paint()}});
 const go=()=>{const el=document.getElementById(location.hash.slice(1))||document.getElementById('home'),v=el.closest('[data-v]')||document.getElementById('home');
 for(const m of $('[data-v]'))m.classList.toggle('on',m===v);
+const L=document.getElementById('lsw');L.href=L.getAttribute('href').split('#')[0]+(el.id==='home'?'':'#'+el.id);
 document.title=(v.dataset.t?v.dataset.t+' | ':'')+'מאמנים את המוח בשיחה';
 const c=v.id==='home'?(el.id||'home'):v.id==='sources'||v.id==='watch'||v.id==='about'?v.id:'skills';for(const a of $('nav a'))a.hash==='#'+c?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
 el===v?scrollTo(0,0):el.scrollIntoView()};
